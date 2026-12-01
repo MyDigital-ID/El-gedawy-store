@@ -1754,14 +1754,15 @@
       },
       {
         "code": 635,
-        "name": "فرشةاسنان د بورش",
+        "name": "فرشةاسنان د براش",
         "price": 30,
         "image": "assets/uploads/p-635-mx4h3bfs.jpg"
       },
       {
         "code": 673,
         "name": "فرشة اورل بي ميديم",
-        "price": 40
+        "price": 40,
+        "image": "assets/uploads/p-673-mx4h3w76.jpg"
       }
     ]
   },
