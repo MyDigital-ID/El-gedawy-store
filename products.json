@@ -631,6 +631,12 @@
     "title": "منظفات عامة وأرضيات",
     "products": [
       {
+        "code": 803,
+        "name": "فيبا بخاخ منظف و ملمع ",
+        "price": 70,
+        "image": "assets/uploads/p-803-mx4gmaoq.jpg"
+      },
+      {
         "code": 787,
         "name": "جنرال حمام ٥٠ مل",
         "price": 85,
@@ -1506,24 +1512,6 @@
         "name": "جليد بخاخ توت",
         "price": 55,
         "image": "assets/uploads/p-230-mwm2dotz.jpg"
-      },
-      {
-        "code": 319,
-        "name": "فيبا بخاخ لافندر 635 جم",
-        "price": 70,
-        "image": "assets/uploads/p-319-mwm28scm.jpg"
-      },
-      {
-        "code": 320,
-        "name": "فيبا بخاخ نعناع 635 جم",
-        "price": 70,
-        "image": "assets/uploads/p-320-mwm29f86.jpg"
-      },
-      {
-        "code": 321,
-        "name": "فيبا بخاخ ليمون 635 جم",
-        "price": 70,
-        "image": "assets/uploads/p-321-mwm29pav.jpg"
       },
       {
         "code": 405,
