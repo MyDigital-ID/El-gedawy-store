@@ -1,25 +1,11 @@
 {
   "offers": [
     {
-      "title": "عروض وخصومات",
-      "desc": "باكت ٢٤ و عبوة ٥٠٠ منديل و عبوة ١٠٠ منديل ",
-      "price": 140,
-      "oldPrice": 148,
-      "img": "assets/uploads/offer-0-mw9c6lar.jpg"
-    },
-    {
-      "title": "عرض البيت السعيد",
-      "desc": "عبوة بريكس و بخاخ بليدج ملمع أثاث و بخاخ معطر برائحة العود",
-      "price": 170,
+      "title": "بريل2.5لتر+جينرال700جم",
+      "desc": "",
+      "price": 160,
       "oldPrice": 180,
-      "img": "assets/uploads/offer-1-mw9dmfm7.jpg"
-    },
-    {
-      "title": "عرض الحفاظ على النظافه",
-      "desc": "رول مفارش السفره + رول أكياس القمامه ",
-      "price": 80,
-      "oldPrice": 90,
-      "img": "assets/uploads/offer-2-mw9e5a6f.jpg"
+      "img": "assets/uploads/offer-0-mx60p6nv.jpg"
     }
   ],
   "categories": {
