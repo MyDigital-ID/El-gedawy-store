@@ -2283,6 +2283,12 @@
     "title": "بخور وعطور",
     "products": [
       {
+        "code": 827,
+        "name": "سبراى زاك 175مل",
+        "price": 230,
+        "image": "assets/uploads/p-827-mx61ynen.jpg"
+      },
+      {
         "code": 795,
         "name": "٥ خمسات كبير",
         "price": 60,
