@@ -33,7 +33,8 @@
     {
       "title": "مفيش بيت مفيهوش ديتول",
       "price": 0,
-      "img": "assets/uploads/feat-0-mw99f1fy.jpg"
+      "img": "assets/uploads/feat-0-mw99f1fy.jpg",
+      "showPrice": false
     },
     {
       "title": "كلوركس البيت السعيد",
@@ -41,9 +42,9 @@
       "img": "assets/uploads/feat-1-mw9z1bpv.jpg"
     },
     {
-      "title": "مقدرش يعدي يوم",
+      "title": "الجداوي.. اسم تثق به لنظافة بيتك وجمالك",
       "price": 0,
-      "img": "assets/uploads/feat-2-mw9b2z9g.jpg"
+      "img": "assets/uploads/feat-2-mx64hj0v.jpg"
     },
     {
       "title": "البدايه الصح ليوم طويل",
