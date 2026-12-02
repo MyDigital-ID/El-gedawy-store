@@ -996,6 +996,12 @@
     "title": "منظفات الغسيل",
     "products": [
       {
+        "code": 817,
+        "name": "اوكسي يدوى 1.5ك",
+        "price": 120,
+        "image": "assets/uploads/p-817-mx60fbuh.jpg"
+      },
+      {
         "code": 808,
         "name": "اوكسى فوق اوتوماتيك 1ك",
         "price": 85,
