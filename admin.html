@@ -134,6 +134,12 @@
         <!-- تبويب المنتجات -->
         <div id="productsTab" class="tab-content active">
             <h3>المنتجات والصور</h3>
+            <button onclick="toggleNewCat()" style="width:100%;margin:0 0 8px;background:#2a9d8f">➕ إضافة قسم جديد</button>
+            <div id="newCatBox" class="category-card-admin hidden">
+                <label>اسم القسم الجديد:</label>
+                <input type="text" id="newCatName" placeholder="مثال: منظفات سيراميك" maxlength="60">
+                <div style="display:flex;gap:8px"><button class="mini" style="flex:1" onclick="addCategory()">✔ إنشاء القسم</button><button class="btn-danger mini" onclick="toggleNewCat()">إلغاء</button></div>
+            </div>
             <select id="categorySelect" onchange="loadProducts()">
                 <option value="">-- اختر قسم --</option>
             </select>
@@ -231,7 +237,7 @@ function renderUI(){
    <input type="number" value="${esc(o.oldPrice)}" placeholder="السعر القديم" onchange="D.offers[${i}].oldPrice=Number(this.value)"></div>
   <button class="btn-danger mini" onclick="delOffer(${i})">🗑 حذف العرض</button></div>`).join('');
  $('categoriesList').innerHTML=Object.keys(D.products).map(k=>`<div class="category-card-admin" style="display:flex;gap:12px;align-items:center">
-  ${th(D.categories[k],`upCat('${k}')`)}<div><b>${esc(D.products[k].title)}</b><div style="font-size:12px;color:#aaa">اضغط الصورة لتغييرها</div></div></div>`).join('');
+  ${th(D.categories[k],`upCat('${k}')`)}<div><b>${esc(D.products[k].title)}</b><div style="font-size:12px;color:#aaa">${D.categories[k]?'اضغط الصورة لتغييرها':'بدون صورة — اضغط المربع الرمادي لإضافة صورة'}</div></div></div>`).join('');
  $('featList').innerHTML=D.featured.map((f,i)=>`<div class="offer-card-admin"><div style="display:flex;gap:10px;align-items:center">${th(f.img,`upFeat(${i})`)}<div style="flex:1"><input type="text" value="${esc(f.title)}" placeholder="اسم المنتج" onchange="D.featured[${i}].title=this.value"><input type="number" value="${esc(f.price)}" placeholder="السعر" onchange="D.featured[${i}].price=Number(this.value)"><label style="display:flex;gap:6px;align-items:center;margin-top:6px;font-size:14px"><input type="checkbox" style="width:auto" ${f.showPrice===true?'checked':''} onchange="D.featured[${i}].showPrice=this.checked"> إظهار السعر</label></div></div><div style="display:flex;gap:8px"><button class="mini" onclick="moveFeat(${i},-1)">⬆</button><button class="mini" onclick="moveFeat(${i},1)">⬇</button><button class="btn-danger mini" onclick="delFeat(${i})">🗑 حذف</button></div></div>`).join('');
  $('bannerBox').innerHTML=th(D.banner,'upBanner()',true)+'<div style="font-size:12px;color:#aaa">اضغط الصورة لتغييرها</div>';
 }
@@ -244,6 +250,18 @@ function loadProducts(){
   <input class="pr" type="number" value="${esc(p.price)}" placeholder="السعر" onchange="D.products['${c}'].products[${i}].price=Number(this.value)">
   <input class="pr" type="number" value="${esc(p.oldPrice||'')}" placeholder="قبل الخصم" onchange="setOld('${c}',${i},this.value)"></div>
   <button class="btn-danger mini" onclick="delProd('${c}',${i})">🗑</button></div>`).join('');
+}
+function toggleNewCat(){const b=$('newCatBox');b.classList.toggle('hidden');if(!b.classList.contains('hidden')){$('newCatName').value='';$('newCatName').focus()}}
+function addCategory(){
+ const t=$('newCatName').value.replace(/\s+/g,' ').trim();
+ if(!t)return alert('اكتب اسم القسم الأول');
+ const nz=x=>String(x).replace(/[\u064b-\u0652\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').trim().toLowerCase();
+ if(Object.values(D.products).some(c=>nz(c.title)===nz(t)))return alert('يوجد قسم بنفس هذا الاسم بالفعل');
+ let k;do{k='sec_'+Date.now().toString(36)+Math.floor(Math.random()*36).toString(36)}while(D.products[k]);
+ D.products[k]={title:t,products:[]};
+ $('newCatBox').classList.add('hidden');
+ renderUI();$('categorySelect').value=k;loadProducts();
+ alert('تم إنشاء القسم «'+t+'» ✅\nأضف له منتجات، ويمكنك إضافة صورة له من تبويب «الأقسام».\nولا تنسَ الضغط على «حفظ جميع التعديلات على GitHub» ليظهر في الموقع.');
 }
 function addProduct(){const c=$('categorySelect').value;if(!c)return alert('اختر القسم الأول');
  let m=0;for(const k in D.products)D.products[k].products.forEach(p=>m=Math.max(m,p.code||0));
