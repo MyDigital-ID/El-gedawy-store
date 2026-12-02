@@ -4226,6 +4226,12 @@
     "title": "مستلزمات متنوعة",
     "products": [
       {
+        "code": 826,
+        "name": "كب كيك",
+        "price": 15,
+        "image": "assets/uploads/p-826-mx61wnmj.jpg"
+      },
+      {
         "code": 802,
         "name": "بخاخ سيلكون",
         "price": 25,
