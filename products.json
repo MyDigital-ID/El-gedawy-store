@@ -948,6 +948,12 @@
     "title": "منظفات الغسيل",
     "products": [
       {
+        "code": 808,
+        "name": "اوكسى فوق اوتوماتيك 1ك",
+        "price": 85,
+        "image": "assets/uploads/p-808-mx5zw8ui.jpg"
+      },
+      {
         "code": 126,
         "name": "اوكسى سوفت نسيم 3 ل",
         "price": 200,
