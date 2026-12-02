@@ -996,6 +996,12 @@
     "title": "منظفات الغسيل",
     "products": [
       {
+        "code": 819,
+        "name": "باهي يدوى 1ك",
+        "price": 70,
+        "image": "assets/uploads/p-819-mx60ik0f.jpg"
+      },
+      {
         "code": 817,
         "name": "اوكسي يدوى 1.5ك",
         "price": 120,
