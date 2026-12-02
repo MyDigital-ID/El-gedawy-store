@@ -3,6 +3,12 @@
     "title": "مناديل ورقية وورق تواليت",
     "products": [
       {
+        "code": 812,
+        "name": "وايت مطبخ 2رول",
+        "price": 30,
+        "image": "assets/uploads/p-812-mx603suo.jpg"
+      },
+      {
         "code": 811,
         "name": "XXLوايت رول مطبخ",
         "price": 115,
