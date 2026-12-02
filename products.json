@@ -3,6 +3,12 @@
     "title": "مناديل ورقية وورق تواليت",
     "products": [
       {
+        "code": 813,
+        "name": "وايت جيب احذية",
+        "price": 7,
+        "image": "assets/uploads/p-813-mx6073jx.jpg"
+      },
+      {
         "code": 812,
         "name": "وايت مطبخ 2رول",
         "price": 30,
