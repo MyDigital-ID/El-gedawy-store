@@ -685,6 +685,12 @@
     "title": "منظفات عامة وأرضيات",
     "products": [
       {
+        "code": 829,
+        "name": "فنيك العاشر 350 مل",
+        "price": 47,
+        "image": "assets/uploads/p-829-mx621tbf.jpg"
+      },
+      {
         "code": 804,
         "name": "ديتول 235 مل",
         "price": 175,
