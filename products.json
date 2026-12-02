@@ -996,6 +996,12 @@
     "title": "منظفات الغسيل",
     "products": [
       {
+        "code": 820,
+        "name": "باهى يدوى445جم",
+        "price": 30,
+        "image": "assets/uploads/p-820-mx60jdp3.jpg"
+      },
+      {
         "code": 819,
         "name": "باهي يدوى 1ك",
         "price": 70,
