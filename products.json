@@ -3,6 +3,12 @@
     "title": "مناديل ورقية وورق تواليت",
     "products": [
       {
+        "code": 815,
+        "name": "وايت مزيل مكياج 80ق",
+        "price": 45,
+        "image": "assets/uploads/p-815-mx60b90e.jpg"
+      },
+      {
         "code": 814,
         "name": "وايت مزيل مكياج 50ق",
         "price": 35,
