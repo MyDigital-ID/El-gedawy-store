@@ -2283,6 +2283,12 @@
     "title": "بخور وعطور",
     "products": [
       {
+        "code": 828,
+        "name": "سبراي فوج120مل",
+        "price": 125,
+        "image": "assets/uploads/p-828-mx62073v.jpg"
+      },
+      {
         "code": 827,
         "name": "سبراى زاك 175مل",
         "price": 230,
