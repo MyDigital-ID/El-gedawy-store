@@ -4006,6 +4006,12 @@
     "title": "أدوات نظافة منزلية",
     "products": [
       {
+        "code": 835,
+        "name": "كحول طبى 75 مل",
+        "price": 20,
+        "image": "assets/uploads/p-835-mx62c6rp.jpg"
+      },
+      {
         "code": 834,
         "name": "جوانتى مطبخ",
         "price": 65,
