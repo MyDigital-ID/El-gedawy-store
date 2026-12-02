@@ -1717,6 +1717,12 @@
     "title": "حفاضات ومعجون أسنان",
     "products": [
       {
+        "code": 839,
+        "name": "XL فاين كبار السن28ق",
+        "price": 0,
+        "image": "assets/uploads/p-839-mx62tywv.jpg"
+      },
+      {
         "code": 391,
         "name": "خلة اسنان بلاستيك",
         "price": 15,
