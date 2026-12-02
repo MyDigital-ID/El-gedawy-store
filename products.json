@@ -1419,6 +1419,12 @@
     "title": "منظفات أطباق ومطبخ",
     "products": [
       {
+        "code": 837,
+        "name": "بيريل ظرف 35مل",
+        "price": 3,
+        "image": "assets/uploads/p-837-mx62q614.jpg"
+      },
+      {
         "code": 818,
         "name": "وفير سائل مواعين690جم",
         "price": 35,
