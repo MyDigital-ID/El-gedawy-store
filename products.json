@@ -2331,6 +2331,12 @@
     "title": "بخور وعطور",
     "products": [
       {
+        "code": 841,
+        "name": "بخور السبع عطور",
+        "price": 25,
+        "image": "assets/uploads/p-841-mx62wn6t.jpg"
+      },
+      {
         "code": 828,
         "name": "سبراي فوج120مل",
         "price": 125,
