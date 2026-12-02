@@ -3,6 +3,12 @@
     "title": "مناديل ورقية وورق تواليت",
     "products": [
       {
+        "code": 809,
+        "name": "وايت500منديل عرض",
+        "price": 90,
+        "image": "assets/uploads/p-809-mx5zyy85.jpg"
+      },
+      {
         "code": 806,
         "name": "بابيا تواليت ٦ رول",
         "price": 65,
