@@ -685,6 +685,12 @@
     "title": "منظفات عامة وأرضيات",
     "products": [
       {
+        "code": 831,
+        "name": "شامبو سجاد 1 لتر",
+        "price": 80,
+        "image": "assets/uploads/p-831-mx6249b4.jpg"
+      },
+      {
         "code": 830,
         "name": "فايتر فلاش 1180 مل",
         "price": 70,
