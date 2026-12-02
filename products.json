@@ -3,6 +3,12 @@
     "title": "مناديل ورقية وورق تواليت",
     "products": [
       {
+        "code": 816,
+        "name": "وايت مطبخ 12رول",
+        "price": 135,
+        "image": "assets/uploads/p-816-mx60dalb.jpg"
+      },
+      {
         "code": 815,
         "name": "وايت مزيل مكياج 80ق",
         "price": 45,
