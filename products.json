@@ -3,6 +3,12 @@
     "title": "مناديل ورقية وورق تواليت",
     "products": [
       {
+        "code": 838,
+        "name": "فاين تواليت 24 بكرة",
+        "price": 125,
+        "image": "assets/uploads/p-838-mx62rtq9.jpg"
+      },
+      {
         "code": 816,
         "name": "وايت مطبخ 12رول",
         "price": 135,
