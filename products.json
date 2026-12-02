@@ -1371,6 +1371,12 @@
     "title": "منظفات أطباق ومطبخ",
     "products": [
       {
+        "code": 818,
+        "name": "وفير سائل مواعين690جم",
+        "price": 35,
+        "image": "assets/uploads/p-818-mx60h79p.jpg"
+      },
+      {
         "code": 805,
         "name": "بريل بلسم ٦٠٠ مل",
         "price": 50,
