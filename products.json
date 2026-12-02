@@ -3534,6 +3534,12 @@
     "title": "شاور جل وعناية بالجسم",
     "products": [
       {
+        "code": 832,
+        "name": "لوف شبكية",
+        "price": 25,
+        "image": "assets/uploads/p-832-mx6262eq.jpg"
+      },
+      {
         "code": 792,
         "name": "ناسيت ٢",
         "price": 12,
