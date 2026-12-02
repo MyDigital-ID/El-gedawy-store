@@ -996,6 +996,12 @@
     "title": "منظفات الغسيل",
     "products": [
       {
+        "code": 824,
+        "name": "باهي اوتاميتك 9ك",
+        "price": 495,
+        "image": "assets/uploads/p-824-mx61qy7j.jpg"
+      },
+      {
         "code": 820,
         "name": "باهى يدوى445جم",
         "price": 30,
