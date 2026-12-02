@@ -2465,6 +2465,12 @@
     "title": "صابون",
     "products": [
       {
+        "code": 822,
+        "name": "صابونة رويال لازر 110جم",
+        "price": 19,
+        "image": "assets/uploads/p-822-mx60qwdf.jpg"
+      },
+      {
         "code": 821,
         "name": "صابونة ريفولى110جم",
         "price": 17,
