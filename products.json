@@ -1014,6 +1014,12 @@
     "title": "منظفات الغسيل",
     "products": [
       {
+        "code": 836,
+        "name": "اوكسى جل 4لتر",
+        "price": 325,
+        "image": "assets/uploads/p-836-mx62em7p.jpg"
+      },
+      {
         "code": 825,
         "name": "باهي يدوي 1.5ك",
         "price": 100,
