@@ -685,6 +685,12 @@
     "title": "منظفات عامة وأرضيات",
     "products": [
       {
+        "code": 830,
+        "name": "فايتر فلاش 1180 مل",
+        "price": 70,
+        "image": "assets/uploads/p-830-mx6236s4.jpg"
+      },
+      {
         "code": 829,
         "name": "فنيك العاشر 350 مل",
         "price": 47,
