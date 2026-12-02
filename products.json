@@ -2557,6 +2557,12 @@
     "title": "عناية بالشعر",
     "products": [
       {
+        "code": 807,
+        "name": "لينا روز واكس140مل",
+        "price": 30,
+        "image": "assets/uploads/p-807-mx5ztxy0.jpg"
+      },
+      {
         "code": 797,
         "name": "بلوب اكس واكس ١٤٠ جم",
         "price": 60,
