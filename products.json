@@ -3534,6 +3534,12 @@
     "title": "شاور جل وعناية بالجسم",
     "products": [
       {
+        "code": 833,
+        "name": "لوف طبيعى استحمام",
+        "price": 35,
+        "image": "assets/uploads/p-833-mx627910.jpg"
+      },
+      {
         "code": 832,
         "name": "لوف شبكية",
         "price": 25,
