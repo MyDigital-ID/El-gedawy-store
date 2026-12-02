@@ -3,6 +3,12 @@
     "title": "مناديل ورقية وورق تواليت",
     "products": [
       {
+        "code": 810,
+        "name": "وايت مضغوط6بكرة",
+        "price": 70,
+        "image": "assets/uploads/p-810-mx6018n7.jpg"
+      },
+      {
         "code": 809,
         "name": "وايت500منديل عرض",
         "price": 90,
