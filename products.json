@@ -4006,6 +4006,12 @@
     "title": "أدوات نظافة منزلية",
     "products": [
       {
+        "code": 834,
+        "name": "جوانتى مطبخ",
+        "price": 65,
+        "image": "assets/uploads/p-834-mx628huj.jpg"
+      },
+      {
         "code": 4,
         "name": "سفنجة يد",
         "price": 25,
