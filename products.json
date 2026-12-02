@@ -3833,6 +3833,12 @@
     "title": "مبيدات حشرية",
     "products": [
       {
+        "code": 823,
+        "name": "لعنة الفراعنة الاصلية",
+        "price": 25,
+        "image": "assets/uploads/p-823-mx60sg22.jpg"
+      },
+      {
         "code": 779,
         "name": "ايكسوكيل",
         "price": 45,
