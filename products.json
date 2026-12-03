@@ -4364,6 +4364,12 @@
     "title": "مستلزمات متنوعة",
     "products": [
       {
+        "code": 864,
+        "name": "استرتش 35 سم 2.3ك",
+        "price": 325,
+        "image": "assets/uploads/p-864-mx7dtgmq.jpg"
+      },
+      {
         "code": 853,
         "name": "قصافه كارت",
         "price": 25,
