@@ -4553,6 +4553,12 @@
     "title": "عناية المرأة",
     "products": [
       {
+        "code": 859,
+        "name": "ماء مسيلار منظف بالزيت 100 مل",
+        "price": 0,
+        "image": "assets/uploads/p-859-mx7div32.jpg"
+      },
+      {
         "code": 858,
         "name": "غارنيه ماء مسيلار 100 مل",
         "price": 110,
