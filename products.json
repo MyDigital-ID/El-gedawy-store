@@ -2579,6 +2579,12 @@
     "title": "صابون",
     "products": [
       {
+        "code": 871,
+        "name": "صابونة ديتول165جم",
+        "price": 50,
+        "image": "assets/uploads/p-871-mx7ee55r.jpg"
+      },
+      {
         "code": 852,
         "name": "صابونه لايف بوى 115 جرام",
         "price": 35,
