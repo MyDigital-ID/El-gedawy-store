@@ -2561,6 +2561,12 @@
     "title": "صابون",
     "products": [
       {
+        "code": 852,
+        "name": "صابونه لايف بوى 115 جرام",
+        "price": 0,
+        "image": "assets/uploads/p-852-mx7cubb1.jpg"
+      },
+      {
         "code": 822,
         "name": "صابونة رويال لازر 110جم",
         "price": 19,
