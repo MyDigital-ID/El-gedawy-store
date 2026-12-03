@@ -1026,6 +1026,12 @@
     "title": "منظفات الغسيل",
     "products": [
       {
+        "code": 865,
+        "name": "برسيل جل بلاك 900 مل",
+        "price": 0,
+        "image": "assets/uploads/p-865-mx7duf3q.jpg"
+      },
+      {
         "code": 846,
         "name": "برسيل يدوى كيلو ونص",
         "price": 120,
