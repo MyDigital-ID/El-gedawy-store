@@ -1026,6 +1026,12 @@
     "title": "منظفات الغسيل",
     "products": [
       {
+        "code": 845,
+        "name": "برسيل يدوى كيلو",
+        "price": 85,
+        "image": "assets/uploads/p-845-mx7c9b29.jpg"
+      },
+      {
         "code": 836,
         "name": "اوكسى جل 4لتر",
         "price": 325,
