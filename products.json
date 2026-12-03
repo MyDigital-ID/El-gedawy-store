@@ -260,6 +260,12 @@
     "title": "مزيلات عرق وعناية شخصية",
     "products": [
       {
+        "code": 843,
+        "name": "نيفيا بليه رجالى 50 مل",
+        "price": 90,
+        "image": "assets/uploads/p-843-mx7c6ah0.jpg"
+      },
+      {
         "code": 793,
         "name": "رول زاك ٥٠ مل",
         "price": 65,
