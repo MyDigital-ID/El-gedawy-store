@@ -4382,6 +4382,12 @@
     "title": "مستلزمات متنوعة",
     "products": [
       {
+        "code": 870,
+        "name": "كحول 1 لتر 70",
+        "price": 100,
+        "image": "assets/uploads/p-870-mx7e8j2b.jpg"
+      },
+      {
         "code": 864,
         "name": "استرتش 35 سم 2.3ك",
         "price": 325,
