@@ -3,6 +3,12 @@
     "title": "مناديل ورقية وورق تواليت",
     "products": [
       {
+        "code": 867,
+        "name": "وايت 210منديل",
+        "price": 17,
+        "image": "assets/uploads/p-867-mx7dx75s.jpg"
+      },
+      {
         "code": 838,
         "name": "فاين تواليت 24 بكرة",
         "price": 125,
