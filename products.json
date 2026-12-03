@@ -2563,7 +2563,7 @@
       {
         "code": 852,
         "name": "صابونه لايف بوى 115 جرام",
-        "price": 0,
+        "price": 35,
         "image": "assets/uploads/p-852-mx7cubb1.jpg"
       },
       {
@@ -4345,6 +4345,12 @@
   "misc": {
     "title": "مستلزمات متنوعة",
     "products": [
+      {
+        "code": 853,
+        "name": "قصافه كارت",
+        "price": 0,
+        "image": "assets/uploads/p-853-mx7cvm8z.jpg"
+      },
       {
         "code": 826,
         "name": "كب كيك",
