@@ -1562,6 +1562,12 @@
     "title": "معطرات جو",
     "products": [
       {
+        "code": 872,
+        "name": "جليد بوكر غيار269مل",
+        "price": 130,
+        "image": "assets/uploads/p-872-mx7efz3r.jpg"
+      },
+      {
         "code": 331,
         "name": "ماكسيل معطر رومبا",
         "price": 55,
