@@ -2750,6 +2750,12 @@
     "title": "عناية بالشعر",
     "products": [
       {
+        "code": 862,
+        "name": "حمام كريم منك 400 مل",
+        "price": 80,
+        "image": "assets/uploads/p-862-mx7dmgr3.jpg"
+      },
+      {
         "code": 857,
         "name": "شامبو ليس كارتيز 400 مل",
         "price": 145,
@@ -4553,9 +4559,14 @@
     "title": "عناية المرأة",
     "products": [
       {
+        "code": 861,
+        "name": "منتج جديد",
+        "price": 0
+      },
+      {
         "code": 860,
         "name": "كريم وان 40 جرام للبشره الحساسه",
-        "price": 0,
+        "price": 25,
         "image": "assets/uploads/p-860-mx7dl11u.jpg"
       },
       {
