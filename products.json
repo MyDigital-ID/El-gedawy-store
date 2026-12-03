@@ -2750,6 +2750,12 @@
     "title": "عناية بالشعر",
     "products": [
       {
+        "code": 857,
+        "name": "شامبو ليس كارتيز 400 مل",
+        "price": 145,
+        "image": "assets/uploads/p-857-mx7deazo.jpg"
+      },
+      {
         "code": 854,
         "name": "جل مان لوك 250 جرام",
         "price": 45,
