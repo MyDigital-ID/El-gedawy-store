@@ -4529,6 +4529,12 @@
     "title": "عناية المرأة",
     "products": [
       {
+        "code": 851,
+        "name": "كوكو واكس عجينه بيضاء 100 جرام",
+        "price": 28,
+        "image": "assets/uploads/p-851-mx7cp4lj.jpg"
+      },
+      {
         "code": 850,
         "name": "حرير سويت مزيل شعر 100 جرام",
         "price": 25,
