@@ -1026,6 +1026,12 @@
     "title": "منظفات الغسيل",
     "products": [
       {
+        "code": 846,
+        "name": "برسيل يدوى كيلو ونص",
+        "price": 120,
+        "image": "assets/uploads/p-846-mx7c9xl7.jpg"
+      },
+      {
         "code": 845,
         "name": "برسيل يدوى كيلو",
         "price": 85,
