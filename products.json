@@ -4503,6 +4503,13 @@
   },
   "sec_mx7brg6jv": {
     "title": "عناية المرأة",
-    "products": []
+    "products": [
+      {
+        "code": 842,
+        "name": "يفيا بليه حريمى",
+        "price": 80,
+        "image": "assets/uploads/p-842-mx7c4tw2.jpg"
+      }
+    ]
   }
 }
