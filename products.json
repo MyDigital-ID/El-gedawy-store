@@ -4559,9 +4559,15 @@
     "title": "عناية المرأة",
     "products": [
       {
-        "code": 861,
+        "code": 863,
         "name": "منتج جديد",
         "price": 0
+      },
+      {
+        "code": 861,
+        "name": "صن سويت  لازاله الشعر 3 قطع",
+        "price": 15,
+        "image": "assets/uploads/p-861-mx7dnpcz.jpg"
       },
       {
         "code": 860,
