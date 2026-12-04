@@ -227,7 +227,7 @@ function up(kind,id,set){
 const th=(p,fn,big)=>`<img class="thumb${big?' big':''}" src="${esc(src(p))}" alt="" onclick="${fn}">`;
 function renderUI(){
  const sel=$('categorySelect'),cur=sel.value;
- sel.innerHTML='<option value="">-- اختر قسم --</option>'+Object.keys(D.products).map(k=>`<option value="${k}">${esc(D.products[k].title)}</option>`).join('');
+ sel.innerHTML='<option value="">-- اختر قسم --</option>'+Object.keys(D.products).map(k=>`<option value="${k}">${esc(D.products[k].title)}${D.products[k].hidden?' (مخفي)':''}</option>`).join('');
  sel.value=cur;loadProducts();
  $('offersList').innerHTML=D.offers.map((o,i)=>`<div class="offer-card-admin">
   <div style="display:flex;gap:10px;align-items:center">${th(o.img,`upOffer(${i})`)}<div style="flex:1">
@@ -237,7 +237,8 @@ function renderUI(){
    <input type="number" value="${esc(o.oldPrice)}" placeholder="السعر القديم" onchange="D.offers[${i}].oldPrice=Number(this.value)"></div>
   <button class="btn-danger mini" onclick="delOffer(${i})">🗑 حذف العرض</button></div>`).join('');
  $('categoriesList').innerHTML=Object.keys(D.products).map(k=>`<div class="category-card-admin" style="display:flex;gap:12px;align-items:center">
-  ${th(D.categories[k],`upCat('${k}')`)}<div><b>${esc(D.products[k].title)}</b><div style="font-size:12px;color:#aaa">${D.categories[k]?'اضغط الصورة لتغييرها':'بدون صورة — اضغط المربع الرمادي لإضافة صورة'}</div></div></div>`).join('');
+  ${th(D.categories[k],`upCat('${k}')`)}<div style="flex:1"><b>${esc(D.products[k].title)}</b>${D.products[k].hidden?' <span style="color:#e63946;font-size:13px">(مخفي عن الموقع)</span>':''}<div style="font-size:12px;color:#aaa">${D.categories[k]?'اضغط الصورة لتغييرها':'بدون صورة — اضغط المربع الرمادي لإضافة صورة'}</div>
+  <div style="display:flex;gap:8px;margin-top:6px"><button class="mini" onclick="toggleHide('${k}')">${D.products[k].hidden?'👁 إظهار القسم':'🙈 إخفاء القسم'}</button><button class="btn-danger mini" onclick="delCategory('${k}')">🗑 حذف القسم</button></div></div></div>`).join('');
  $('featList').innerHTML=D.featured.map((f,i)=>`<div class="offer-card-admin"><div style="display:flex;gap:10px;align-items:center">${th(f.img,`upFeat(${i})`)}<div style="flex:1"><input type="text" value="${esc(f.title)}" placeholder="اسم المنتج" onchange="D.featured[${i}].title=this.value"><input type="number" value="${esc(f.price)}" placeholder="السعر" onchange="D.featured[${i}].price=Number(this.value)"><label style="display:flex;gap:6px;align-items:center;margin-top:6px;font-size:14px"><input type="checkbox" style="width:auto" ${f.showPrice===true?'checked':''} onchange="D.featured[${i}].showPrice=this.checked"> إظهار السعر</label></div></div><div style="display:flex;gap:8px"><button class="mini" onclick="moveFeat(${i},-1)">⬆</button><button class="mini" onclick="moveFeat(${i},1)">⬇</button><button class="btn-danger mini" onclick="delFeat(${i})">🗑 حذف</button></div></div>`).join('');
  $('bannerBox').innerHTML=th(D.banner,'upBanner()',true)+'<div style="font-size:12px;color:#aaa">اضغط الصورة لتغييرها</div>';
 }
@@ -248,7 +249,8 @@ function loadProducts(){
  l.innerHTML=D.products[c].products.map((p,i)=>`<div class="product-row">${th(p.image,`upProd('${c}',${i})`)}
   <div style="flex:1;min-width:0"><input class="nm" type="text" value="${esc(p.name)}" onchange="D.products['${c}'].products[${i}].name=this.value">
   <input class="pr" type="number" value="${esc(p.price)}" placeholder="السعر" onchange="D.products['${c}'].products[${i}].price=Number(this.value)">
-  <input class="pr" type="number" value="${esc(p.oldPrice||'')}" placeholder="قبل الخصم" onchange="setOld('${c}',${i},this.value)"></div>
+  <input class="pr" type="number" value="${esc(p.oldPrice||'')}" placeholder="قبل الخصم" onchange="setOld('${c}',${i},this.value)">
+  <label style="display:flex;gap:6px;align-items:center;margin-top:6px;font-size:14px"><input type="checkbox" style="width:auto" ${p.soldout?'checked':''} onchange="setSold('${c}',${i},this.checked)"> غير متوفر</label></div>
   <button class="btn-danger mini" onclick="delProd('${c}',${i})">🗑</button></div>`).join('');
 }
 function toggleNewCat(){const b=$('newCatBox');b.classList.toggle('hidden');if(!b.classList.contains('hidden')){$('newCatName').value='';$('newCatName').focus()}}
@@ -262,6 +264,28 @@ function addCategory(){
  $('newCatBox').classList.add('hidden');
  renderUI();$('categorySelect').value=k;loadProducts();
  alert('تم إنشاء القسم «'+t+'» ✅\nأضف له منتجات، ويمكنك إضافة صورة له من تبويب «الأقسام».\nولا تنسَ الضغط على «حفظ جميع التعديلات على GitHub» ليظهر في الموقع.');
+}
+function setSold(c,i,v){const p=D.products[c].products[i];if(v)p.soldout=true;else delete p.soldout}
+function toggleHide(k){
+ const s=D.products[k];
+ if(s.hidden){delete s.hidden}
+ else{if(!confirm('إخفاء قسم «'+s.title+'» من الموقع؟\nمنتجاته تفضل محفوظة ويمكنك إظهاره في أي وقت.'))return;s.hidden=true}
+ renderUI();alert('تم ✅ اضغط «حفظ جميع التعديلات على GitHub» ليظهر أثره في الموقع.');
+}
+function backupSection(k){
+ const b=new Blob([JSON.stringify({key:k,section:D.products[k],category_image:D.categories[k]||''},null,1)],{type:'application/json'});
+ const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='backup-'+k+'.json';document.body.appendChild(a);a.click();a.remove();
+}
+function delCategory(k){
+ const s=D.products[k],n=s.products.length;
+ if(n>0){
+  if(!confirm('⚠️ القسم «'+s.title+'» فيه '+n+' منتج، وحذفه سيحذف كل منتجاته نهائياً من الموقع.\nلو عايز تخفيه مؤقتاً استخدم «إخفاء القسم» بدل الحذف.\nتكمل الحذف؟'))return;
+  if(prompt('للتأكيد اكتب كلمة: حذف')!=='حذف')return alert('لم يتم الحذف');
+  backupSection(k);
+ }else if(!confirm('حذف القسم «'+s.title+'»؟'))return;
+ delete D.products[k];delete D.categories[k];
+ const sel=$('categorySelect');if(sel.value===k)sel.value='';
+ renderUI();alert('تم حذف القسم من القائمة. اضغط «حفظ جميع التعديلات على GitHub» لتأكيد الحذف على الموقع.'+(n>0?'\nتم تنزيل نسخة احتياطية من القسم على جهازك.':''));
 }
 function addProduct(){const c=$('categorySelect').value;if(!c)return alert('اختر القسم الأول');
  let m=0;for(const k in D.products)D.products[k].products.forEach(p=>m=Math.max(m,p.code||0));

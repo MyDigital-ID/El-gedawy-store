@@ -25,6 +25,7 @@
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-title" content="الجداوي">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>.product-item.soldout{position:relative}.product-item.soldout .p-img,.product-item.soldout h3,.product-item.soldout .price{opacity:.45}.product-item.soldout::after{content:"غير متوفر";position:absolute;top:10px;right:10px;background:#e63946;color:#fff;font:700 12px Cairo,sans-serif;padding:3px 10px;border-radius:12px}.product-item button.sold-btn{background:#9aa0a6!important;cursor:not-allowed}</style>
 </head>
 <body>
 
@@ -58,7 +59,7 @@
                 })
                 .then(data => {
                     const categoryData = data[categoryId];
-                    if (!categoryData) {
+                    if (!categoryData || categoryData.hidden) {
                         titleElement.innerText = "قسم غير موجود";
                         productsGrid.innerHTML = "<p style='grid-column: 1/-1; text-align:center;'>عذراً، هذا القسم قيد التحديث.</p>";
                         return;
@@ -69,12 +70,12 @@
                     
                     categoryData.products.forEach(product => {
                         const card = document.createElement('div');
-                        card.className = 'product-item';
+                        card.className = 'product-item' + (product.soldout ? ' soldout' : '');
                         card.innerHTML = `
                             ${product.image ? `<img class="p-img" src="${product.image}" loading="lazy" alt="">` : ''}
                             <h3>${product.name}</h3>
                             <div class="price">${product.price} <span>ج.م</span>${product.oldPrice>product.price?` <s class="old">${product.oldPrice}</s> <em class="off">-${Math.round((1-product.price/product.oldPrice)*100)}%</em>`:''}</div>
-                            <button onclick="addToCart(${product.code}, '${product.name.replace(/'/g, "\\'")}', ${product.price})">إضافة للسلة</button>
+                            ${product.soldout ? '<button class="sold-btn" disabled>غير متوفر</button>' : `<button onclick="addToCart(${product.code}, '${product.name.replace(/'/g, "\\'")}', ${product.price})">إضافة للسلة</button>`}
                         `;
                         productsGrid.appendChild(card);
                     });

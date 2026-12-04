@@ -1,4 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
+    document.head.insertAdjacentHTML('beforeend','<style>.sr-sold{font-size:12px;font-weight:700;color:#999;border:1px solid #ccc;border-radius:12px;padding:3px 10px;white-space:nowrap}</style>');
     
     // زر الرجوع: ما نخرجش من الموقع (يقفل السلة/القائمة لو مفتوحين)
     history.pushState({a:1},'');
@@ -53,6 +54,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 let n=0;for (const key in data) {
                     if (data.hasOwnProperty(key)) {
                         const cat = data[key];
+                        if (cat.hidden) continue;
                         const g=grads[n++%grads.length];
                         const card = document.createElement('div');
                         card.className = 'category-card';
@@ -78,7 +80,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const nz=s=>String(s||'').toLowerCase().replace(/[\u064b-\u0652\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه');
         const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
         let all=null,list=[];
-        const load=()=>all?Promise.resolve(all):fetch('products.json').then(r=>r.json()).then(d=>{all=[];for(const k in d)d[k].products.forEach(p=>all.push({p,cat:d[k].title,n:nz(p.name)}));return all}).catch(()=>[]);
+        const load=()=>all?Promise.resolve(all):fetch('products.json').then(r=>r.json()).then(d=>{all=[];for(const k in d){if(d[k].hidden)continue;d[k].products.forEach(p=>all.push({p,cat:d[k].title,n:nz(p.name)}))}return all}).catch(()=>[]);
         sIn.addEventListener('focus',load);
         sIn.addEventListener('input',async()=>{
             const q=nz(sIn.value).trim();
@@ -87,7 +89,7 @@ document.addEventListener("DOMContentLoaded", () => {
             const ws=q.split(/\s+/);
             list=(all||[]).filter(x=>ws.every(w=>x.n.includes(w))).slice(0,40);
             box.classList.add('open');
-            box.innerHTML=list.length?list.map((x,i)=>`<div class="sr-row">${x.p.image?`<img src="${x.p.image}" alt="">`:''}<div class="sr-info"><b>${esc(x.p.name)}</b><small>${esc(x.cat)} — ${x.p.price} ج.م</small></div><button data-i="${i}" aria-label="إضافة للسلة">＋</button></div>`).join(''):'<p class="sr-empty">لا توجد نتائج</p>';
+            box.innerHTML=list.length?list.map((x,i)=>`<div class="sr-row">${x.p.image?`<img src="${x.p.image}" alt="">`:''}<div class="sr-info"><b>${esc(x.p.name)}</b><small>${esc(x.cat)} — ${x.p.price} ج.م</small></div>${x.p.soldout?'<span class="sr-sold">غير متوفر</span>':`<button data-i="${i}" aria-label="إضافة للسلة">＋</button>`}</div>`).join(''):'<p class="sr-empty">لا توجد نتائج</p>';
         });
         box.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const x=list[+b.dataset.i];if(x&&window.addToCart)addToCart(x.p.code,x.p.name,x.p.price)});
     }
