@@ -2780,6 +2780,12 @@
     "title": "عناية بالشعر",
     "products": [
       {
+        "code": 883,
+        "name": "فرشه شعر ELIT BRUSH",
+        "price": 30,
+        "image": "assets/uploads/p-883-mxa6kens.jpg"
+      },
+      {
         "code": 882,
         "name": "فرشه شعر فك تشابك",
         "price": 25,
