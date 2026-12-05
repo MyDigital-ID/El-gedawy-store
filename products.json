@@ -2780,6 +2780,12 @@
     "title": "عناية بالشعر",
     "products": [
       {
+        "code": 885,
+        "name": "فرشه شعر JOLLY",
+        "price": 30,
+        "image": "assets/uploads/p-885-mxa6nvvy.jpg"
+      },
+      {
         "code": 884,
         "name": "فرشه شعر BONITA",
         "price": 25,
