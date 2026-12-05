@@ -2780,6 +2780,12 @@
     "title": "عناية بالشعر",
     "products": [
       {
+        "code": 886,
+        "name": "فرشه شعر هير براش",
+        "price": 35,
+        "image": "assets/uploads/p-886-mxa6p5dw.jpg"
+      },
+      {
         "code": 885,
         "name": "فرشه شعر JOLLY",
         "price": 30,
