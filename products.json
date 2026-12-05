@@ -4472,6 +4472,12 @@
     "title": "مستلزمات متنوعة",
     "products": [
       {
+        "code": 888,
+        "name": "ولاعه بوتجاز",
+        "price": 35,
+        "image": "assets/uploads/p-888-mxa6rxxt.jpg"
+      },
+      {
         "code": 887,
         "name": "فرشه جزم",
         "price": 35,
