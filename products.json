@@ -2780,6 +2780,12 @@
     "title": "عناية بالشعر",
     "products": [
       {
+        "code": 884,
+        "name": "فرشه شعر BONITA",
+        "price": 25,
+        "image": "assets/uploads/p-884-mxa6mxgc.jpg"
+      },
+      {
         "code": 883,
         "name": "فرشه شعر ELIT BRUSH",
         "price": 30,
