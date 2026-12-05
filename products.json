@@ -4311,6 +4311,12 @@
     "title": "أثاث ومستلزمات بلاستيكية",
     "products": [
       {
+        "code": 875,
+        "name": "باسكت الترا 1 لتر",
+        "price": 240,
+        "image": "assets/uploads/p-875-mxa5rpwx.jpg"
+      },
+      {
         "code": 874,
         "name": "باسكت ديكوريشن",
         "price": 210,
