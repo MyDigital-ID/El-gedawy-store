@@ -4311,6 +4311,12 @@
     "title": "أثاث ومستلزمات بلاستيكية",
     "products": [
       {
+        "code": 876,
+        "name": "جاروف وفرشه",
+        "price": 55,
+        "image": "assets/uploads/p-876-mxa5taln.jpg"
+      },
+      {
         "code": 875,
         "name": "باسكت الترا 1 لتر",
         "price": 240,
