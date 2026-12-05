@@ -2780,6 +2780,12 @@
     "title": "عناية بالشعر",
     "products": [
       {
+        "code": 891,
+        "name": "زيت فاتيكا ظرف",
+        "price": 2,
+        "image": "assets/uploads/p-891-mxa74e9g.jpg"
+      },
+      {
         "code": 886,
         "name": "فرشه شعر هير براش",
         "price": 35,
