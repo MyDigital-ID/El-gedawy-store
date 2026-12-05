@@ -4311,6 +4311,12 @@
     "title": "أثاث ومستلزمات بلاستيكية",
     "products": [
       {
+        "code": 877,
+        "name": "فرشه سجاد",
+        "price": 35,
+        "image": "assets/uploads/p-877-mxa5y64f.jpg"
+      },
+      {
         "code": 876,
         "name": "جاروف وفرشه",
         "price": 55,
