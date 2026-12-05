@@ -4311,6 +4311,12 @@
     "title": "أثاث ومستلزمات بلاستيكية",
     "products": [
       {
+        "code": 878,
+        "name": "فرشه تواليت",
+        "price": 120,
+        "image": "assets/uploads/p-878-mxa669r7.jpg"
+      },
+      {
         "code": 877,
         "name": "فرشه سجاد",
         "price": 35,
