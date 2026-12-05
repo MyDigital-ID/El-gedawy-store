@@ -4311,6 +4311,12 @@
     "title": "أثاث ومستلزمات بلاستيكية",
     "products": [
       {
+        "code": 880,
+        "name": "موب مساحه",
+        "price": 130,
+        "image": "assets/uploads/p-880-mxa6froa.jpg"
+      },
+      {
         "code": 879,
         "name": "حبل غسيل",
         "price": 20,
