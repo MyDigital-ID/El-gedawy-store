@@ -27,6 +27,13 @@
       "price": 99,
       "oldPrice": 105,
       "img": "assets/uploads/offer-3-mx7ellns.jpg"
+    },
+    {
+      "title": "هاندووش شوارتز عرض",
+      "desc": "",
+      "price": 90,
+      "oldPrice": 120,
+      "img": "assets/uploads/offer-4-mxa7ac72.jpg"
     }
   ],
   "categories": {
