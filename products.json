@@ -2780,6 +2780,12 @@
     "title": "عناية بالشعر",
     "products": [
       {
+        "code": 882,
+        "name": "فرشه شعر فك تشابك",
+        "price": 25,
+        "image": "assets/uploads/p-882-mxa6j3s7.jpg"
+      },
+      {
         "code": 881,
         "name": "مشط 2 قطعه",
         "price": 25,
