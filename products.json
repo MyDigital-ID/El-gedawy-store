@@ -368,24 +368,6 @@
         "image": "assets/uploads/p-118-mwga9ug4.jpg"
       },
       {
-        "code": 174,
-        "name": "الويز 14 فوطة",
-        "price": 55,
-        "image": "assets/uploads/p-174-mwgaabj8.jpg"
-      },
-      {
-        "code": 175,
-        "name": "الويز 7 فوطة",
-        "price": 35,
-        "image": "assets/uploads/p-175-mwgaarcp.jpg"
-      },
-      {
-        "code": 176,
-        "name": "الويز 8 فوطة خفيف",
-        "price": 35,
-        "image": "assets/uploads/p-176-mwgabd1n.jpg"
-      },
-      {
         "code": 239,
         "name": "اكس اسبراى بلاك نايت 150 مل",
         "price": 155,
@@ -422,118 +404,16 @@
         "image": "assets/uploads/p-410-mwgadr1d.jpg"
       },
       {
-        "code": 411,
-        "name": "لادى سبيد استيك صغير",
-        "price": 200,
-        "image": "assets/uploads/p-411-mwgae61p.jpg"
-      },
-      {
-        "code": 521,
-        "name": "الويز روز 26 ف",
-        "price": 85,
-        "image": "assets/uploads/p-521-mwgaejge.jpg"
-      },
-      {
-        "code": 522,
-        "name": "الويز كوين 14 ف",
-        "price": 70,
-        "image": "assets/uploads/p-522-mwgaewfs.jpg"
-      },
-      {
-        "code": 523,
-        "name": "الويز جامبو 24 ف",
-        "price": 90,
-        "image": "assets/uploads/p-523-mwgaf7ru.jpg"
-      },
-      {
-        "code": 525,
-        "name": "الويز نعومة 8 ف",
-        "price": 50,
-        "image": "assets/uploads/p-525-mwgaflma.jpg"
-      },
-      {
-        "code": 527,
-        "name": "الويز نعومة 14 ف",
-        "price": 100,
-        "image": "assets/uploads/p-527-mwgafy5f.jpg"
-      },
-      {
-        "code": 554,
-        "name": "برايفت فريش روز",
-        "price": 170,
-        "image": "assets/uploads/p-554-mwgagabr.jpg"
-      },
-      {
-        "code": 555,
-        "name": "برايفت فريش بلو",
-        "price": 170,
-        "image": "assets/uploads/p-555-mwgaglaz.jpg"
-      },
-      {
         "code": 650,
         "name": "اكس براميوم 150مل",
         "price": 210,
         "image": "assets/uploads/p-650-mwgagwdq.jpg"
       },
       {
-        "code": 675,
-        "name": "الويز استعمال يومي",
-        "price": 65,
-        "image": "assets/uploads/p-675-mwgah8a4.jpg"
-      },
-      {
-        "code": 721,
-        "name": "ليدى سبيد استيك",
-        "price": 200,
-        "image": "assets/uploads/p-721-mwgai5na.jpg"
-      },
-      {
         "code": 723,
         "name": "سبراي دوف150مل",
         "price": 195,
         "image": "assets/uploads/p-723-mwgaiiry.jpg"
-      },
-      {
-        "code": 733,
-        "name": "بر1يفيت16*18ماكسي ك",
-        "price": 65,
-        "image": "assets/uploads/p-733-mwgaiuft.jpg"
-      },
-      {
-        "code": 735,
-        "name": "برايفت رفيعة جدا12*16",
-        "price": 75,
-        "image": "assets/uploads/p-735-mwgaj4dv.jpg"
-      },
-      {
-        "code": 736,
-        "name": "برايفت رفيعة جدا ليلي",
-        "price": 75,
-        "image": "assets/uploads/p-736-mwgajedr.jpg"
-      },
-      {
-        "code": 737,
-        "name": "برايفت بوكت ماكسي",
-        "price": 35,
-        "image": "assets/uploads/p-737-mwgajp7h.jpg"
-      },
-      {
-        "code": 738,
-        "name": "برايفت بوكت6*26",
-        "price": 100,
-        "image": "assets/uploads/p-738-mwgak3e9.jpg"
-      },
-      {
-        "code": 739,
-        "name": "برايفت بوكت 6*24",
-        "price": 100,
-        "image": "assets/uploads/p-739-mwgal4p2.jpg"
-      },
-      {
-        "code": 740,
-        "name": "برايفت ماكسي ك18*16",
-        "price": 65,
-        "image": "assets/uploads/p-740-mwgaltbb.jpg"
       },
       {
         "code": 768,
@@ -560,18 +440,6 @@
         "image": "assets/uploads/p-160-mwgan1l9.jpg"
       },
       {
-        "code": 206,
-        "name": "مولبيد طويل 8ف",
-        "price": 35,
-        "image": "assets/uploads/p-206-mwganbij.jpg"
-      },
-      {
-        "code": 207,
-        "name": "مولبيد طويل ج 7ف",
-        "price": 35,
-        "image": "assets/uploads/p-207-mwganls6.jpg"
-      },
-      {
         "code": 242,
         "name": "ريكسونا رجالى 50مل",
         "price": 75,
@@ -584,52 +452,10 @@
         "image": "assets/uploads/p-243-mwgao8bi.jpg"
       },
       {
-        "code": 244,
-        "name": "ريكسونا حريمى 50مل",
-        "price": 75,
-        "image": "assets/uploads/p-244-mwgaoihp.jpg"
-      },
-      {
-        "code": 259,
-        "name": "ريكسونا حريمى 20مل",
-        "price": 33,
-        "image": "assets/uploads/p-259-mwgaosp9.jpg"
-      },
-      {
         "code": 382,
         "name": "قطن  ودان",
         "price": 15,
         "image": "assets/uploads/p-382-mwgap3sr.jpg"
-      },
-      {
-        "code": 389,
-        "name": "شفرات كوين",
-        "price": 85,
-        "image": "assets/uploads/p-389-mwgapdrr.jpg"
-      },
-      {
-        "code": 429,
-        "name": "صوفى ازرق عرض 14 ف",
-        "price": 110,
-        "image": "assets/uploads/p-429-mwgapos5.jpg"
-      },
-      {
-        "code": 430,
-        "name": "صوفى فرد 8 ق",
-        "price": 30,
-        "image": "assets/uploads/p-430-mwgapyue.jpg"
-      },
-      {
-        "code": 431,
-        "name": "صوفى فرد 7 ق",
-        "price": 30,
-        "image": "assets/uploads/p-431-mwgaq839.jpg"
-      },
-      {
-        "code": 432,
-        "name": "صوفى جلسرين 14 ف",
-        "price": 55,
-        "image": "assets/uploads/p-432-mwki15of.jpg"
       },
       {
         "code": 433,
