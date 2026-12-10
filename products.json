@@ -548,7 +548,7 @@
       },
       {
         "code": 784,
-        "name": "اسبيروكي ازرق",
+        "name": "اسبيروكس ازرق",
         "price": 120,
         "image": "assets/uploads/p-784-mwxcbghw.jpg"
       },
@@ -783,7 +783,7 @@
       {
         "code": 420,
         "name": "كلوركس الوان 1.89 ل",
-        "price": 130,
+        "price": 135,
         "image": "assets/uploads/p-420-mwkjtx6f.jpg"
       },
       {
@@ -1297,12 +1297,6 @@
         "name": "فيبا ليمون 2كجم",
         "price": 100,
         "image": "assets/uploads/p-284-mwncyvah.jpg"
-      },
-      {
-        "code": 318,
-        "name": "فيبا 4 لتر +600عرض",
-        "price": 190,
-        "image": "assets/uploads/p-318-mwncz66o.jpg"
       },
       {
         "code": 322,
