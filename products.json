@@ -559,12 +559,6 @@
         "image": "assets/uploads/p-783-mwxcaqpg.jpg"
       },
       {
-        "code": 782,
-        "name": "اسبىوكس سباركس",
-        "price": 445,
-        "image": "assets/uploads/p-782-mwxc9v3d.jpg"
-      },
-      {
         "code": 781,
         "name": "جنرال ٧٣٠ مل",
         "price": 50,
@@ -653,12 +647,6 @@
         "name": "سيترس لقهر دهون لتر",
         "price": 110,
         "image": "assets/uploads/p-233-mwkjkf1h.jpg"
-      },
-      {
-        "code": 267,
-        "name": "انتيكه منظف سائل باليمون 10 كجم",
-        "price": 245,
-        "image": "assets/uploads/p-267-mwkjkrr0.jpg"
       },
       {
         "code": 310,
@@ -1142,16 +1130,6 @@
   "dishwash": {
     "title": "منظفات أطباق ومطبخ",
     "products": [
-      {
-        "code": 927,
-        "name": "انتيكه منظف سائل باليمون 10 كجم",
-        "price": 245
-      },
-      {
-        "code": 926,
-        "name": "اسبيروكس سباركس",
-        "price": 445
-      },
       {
         "code": 837,
         "name": "بيريل ظرف 35مل",
