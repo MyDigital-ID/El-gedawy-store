@@ -890,18 +890,6 @@
         "image": "assets/uploads/p-152-mwlw9mub.jpg"
       },
       {
-        "code": 153,
-        "name": "اوكسى سائل صاروخ 1 ل",
-        "price": 65,
-        "image": "assets/uploads/p-153-mwlwa2rh.jpg"
-      },
-      {
-        "code": 154,
-        "name": "اوكسى سائل 2.5 لتر",
-        "price": 135,
-        "image": "assets/uploads/p-154-mwlwaepn.jpg"
-      },
-      {
         "code": 161,
         "name": "اريال اوتوماتيك 1ك",
         "price": 65,
@@ -942,22 +930,10 @@
         "price": 4
       },
       {
-        "code": 170,
-        "name": "بريل 2.5 لتر",
-        "price": 140,
-        "image": "assets/uploads/p-170-mwlwd1a4.jpg"
-      },
-      {
         "code": 171,
         "name": "برسيل اوتو الوان 2.5",
         "price": 220,
         "image": "assets/uploads/p-171-mwlwdegf.jpg"
-      },
-      {
-        "code": 172,
-        "name": "بريل 4 لتر",
-        "price": 210,
-        "image": "assets/uploads/p-172-mwlwdqkn.jpg"
       },
       {
         "code": 180,
@@ -1114,12 +1090,6 @@
         "name": "فانيش سائل 40 مل",
         "price": 15,
         "image": "assets/uploads/p-359-mwlwq0zq.jpg"
-      },
-      {
-        "code": 361,
-        "name": "بريل مواعين 600مل",
-        "price": 48,
-        "image": "assets/uploads/p-361-mwlwqhzx.jpg"
       },
       {
         "code": 368,
