@@ -637,24 +637,6 @@
         "image": "assets/uploads/p-146-mwkji1nd.jpg"
       },
       {
-        "code": 182,
-        "name": "كلوركس  باوتش 100",
-        "price": 10,
-        "image": "assets/uploads/p-182-mwkjikom.jpg"
-      },
-      {
-        "code": 183,
-        "name": "كلوركس الوان باوتش 150",
-        "price": 15,
-        "image": "assets/uploads/p-183-mwkjiw3z.jpg"
-      },
-      {
-        "code": 186,
-        "name": "كلوريل 1050 جم",
-        "price": 23,
-        "image": "assets/uploads/p-186-mwkjjbha.jpg"
-      },
-      {
         "code": 194,
         "name": "ويندكس500 مل",
         "price": 60,
@@ -679,24 +661,6 @@
         "image": "assets/uploads/p-267-mwkjkrr0.jpg"
       },
       {
-        "code": 270,
-        "name": "كلوركس صاروخ 1200مل",
-        "price": 40,
-        "image": "assets/uploads/p-270-mwkk0zcj.jpg"
-      },
-      {
-        "code": 277,
-        "name": "كلوريتا مبيض 1لتر",
-        "price": 25,
-        "image": "assets/uploads/p-277-mwkjlig9.jpg"
-      },
-      {
-        "code": 278,
-        "name": "كلورينو مبيض 1لتر",
-        "price": 15,
-        "image": "assets/uploads/p-278-mx4g0l3j.jpg"
-      },
-      {
         "code": 310,
         "name": "هاربيك باور 190 مل",
         "price": 30,
@@ -715,82 +679,10 @@
         "image": "assets/uploads/p-315-mwkjn6lh.jpg"
       },
       {
-        "code": 316,
-        "name": "كلوريل 2 لتر مبيض",
-        "price": 42,
-        "image": "assets/uploads/p-316-mwkjnn9f.jpg"
-      },
-      {
-        "code": 317,
-        "name": "كلوريل 4 لتر مبيض",
-        "price": 75,
-        "image": "assets/uploads/p-317-mwkjny3j.jpg"
-      },
-      {
-        "code": 328,
-        "name": "سبيد فلاش 900 مل",
-        "price": 25,
-        "image": "assets/uploads/p-328-mwkjo9pt.jpg"
-      },
-      {
-        "code": 340,
-        "name": "كلوريل الوان روز",
-        "price": 55,
-        "image": "assets/uploads/p-340-mwkjooik.jpg"
-      },
-      {
-        "code": 341,
-        "name": "كلوريل الوان ازرق",
-        "price": 55,
-        "image": "assets/uploads/p-341-mwkjoyra.jpg"
-      },
-      {
         "code": 349,
         "name": "ديفاتول 250 مل صنوبر",
         "price": 60,
         "image": "assets/uploads/p-349-mwkjrgem.jpg"
-      },
-      {
-        "code": 412,
-        "name": "كلوركس الوان باوتش 100 مل",
-        "price": 10,
-        "image": "assets/uploads/p-412-mwkjs63r.jpg"
-      },
-      {
-        "code": 413,
-        "name": "كلوركس عادى 950 مل",
-        "price": 35,
-        "image": "assets/uploads/p-413-mwkjsk9u.jpg"
-      },
-      {
-        "code": 414,
-        "name": "كلوركس الوان ازرق 950 مل",
-        "price": 70,
-        "image": "assets/uploads/p-414-mwkjsvxd.jpg"
-      },
-      {
-        "code": 415,
-        "name": "كلوركس الوان روز 950 مل",
-        "price": 70,
-        "image": "assets/uploads/p-415-mwkjt63i.jpg"
-      },
-      {
-        "code": 419,
-        "name": "كلوركس ابيض 1.89 ل",
-        "price": 60,
-        "image": "assets/uploads/p-419-mwkjthhb.jpg"
-      },
-      {
-        "code": 420,
-        "name": "كلوركس الوان 1.89 ل",
-        "price": 135,
-        "image": "assets/uploads/p-420-mwkjtx6f.jpg"
-      },
-      {
-        "code": 425,
-        "name": "كلوركس باودر 30 جم",
-        "price": 5,
-        "image": "assets/uploads/p-425-mwkju8wa.jpg"
       },
       {
         "code": 446,
@@ -815,108 +707,12 @@
         "name": "ديتول 120مل",
         "price": 100,
         "image": "assets/uploads/p-648-mwkjv5qz.jpg"
-      },
-      {
-        "code": 698,
-        "name": "بريكس مزيل بقع",
-        "price": 5,
-        "image": "assets/uploads/p-698-mwkjvj72.jpg"
       }
     ]
   },
   "laundry": {
     "title": "منظفات الغسيل",
     "products": [
-      {
-        "code": 943,
-        "name": "بريكس مزيل بقع",
-        "price": 5
-      },
-      {
-        "code": 942,
-        "name": "كلوركس باودر 30 جم",
-        "price": 5
-      },
-      {
-        "code": 941,
-        "name": "كلوركس الوان 1.89 ل",
-        "price": 135
-      },
-      {
-        "code": 940,
-        "name": "كلوركس ابيض 1.89 ل",
-        "price": 60
-      },
-      {
-        "code": 939,
-        "name": "كلوركس الوان روز 950 مل",
-        "price": 70
-      },
-      {
-        "code": 938,
-        "name": "كلوركس الوان ازرق 950 مل",
-        "price": 70
-      },
-      {
-        "code": 937,
-        "name": "كلوركس عادى 950 مل",
-        "price": 35
-      },
-      {
-        "code": 936,
-        "name": "كلوركس الوان باوتش 100 مل",
-        "price": 10
-      },
-      {
-        "code": 935,
-        "name": "كلوريل الوان ازرق",
-        "price": 55
-      },
-      {
-        "code": 934,
-        "name": "كلوريل الوان روز",
-        "price": 55
-      },
-      {
-        "code": 933,
-        "name": "كلوريل 4 لتر مبيض",
-        "price": 75
-      },
-      {
-        "code": 932,
-        "name": "كلوريل 2 لتر مبيض",
-        "price": 42
-      },
-      {
-        "code": 931,
-        "name": "كلورينو مبيض 1لتر",
-        "price": 15
-      },
-      {
-        "code": 930,
-        "name": "كلوريتا مبيض 1لتر",
-        "price": 25
-      },
-      {
-        "code": 929,
-        "name": "كلوركس صاروخ 1200مل",
-        "price": 40
-      },
-      {
-        "code": 928,
-        "name": "كلوريل 1050 جم",
-        "price": 23
-      },
-      {
-        "code": 927,
-        "name": "كلوركس الوان باوتش 150",
-        "price": 15
-      },
-      {
-        "code": 926,
-        "name": "كلوركس  باوتش 100",
-        "price": 10
-      },
       {
         "code": 866,
         "name": "اريال يدوى كيلو",
