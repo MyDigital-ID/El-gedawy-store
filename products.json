@@ -3795,12 +3795,6 @@
     "title": "أدوات نظافة منزلية",
     "products": [
       {
-        "code": 835,
-        "name": "كحول طبى 75 مل",
-        "price": 20,
-        "image": "assets/uploads/p-835-mx62c6rp.jpg"
-      },
-      {
         "code": 834,
         "name": "جوانتى مطبخ",
         "price": 65,
@@ -3861,12 +3855,6 @@
         "image": "assets/uploads/p-741-mwvyhufi.jpg"
       },
       {
-        "code": 749,
-        "name": "مواس نيست",
-        "price": 15,
-        "image": "assets/uploads/p-749-mwvyi4tz.jpg"
-      },
-      {
         "code": 752,
         "name": "جوانتى اسود",
         "price": 3,
@@ -3901,12 +3889,6 @@
         "name": "سبيد 125جم مسلك",
         "price": 25,
         "image": "assets/uploads/p-330-mwvyknb4.jpg"
-      },
-      {
-        "code": 393,
-        "name": "ليفة اليس",
-        "price": 65,
-        "image": "assets/uploads/p-393-mwvykznw.jpg"
       },
       {
         "code": 436,
