@@ -2686,54 +2686,6 @@
         "image": "assets/uploads/p-486-mwt5xpf2.jpg"
       },
       {
-        "code": 534,
-        "name": "ماسك ايكل ازرق",
-        "price": 25,
-        "image": "assets/uploads/p-534-mwt5y683.jpg"
-      },
-      {
-        "code": 535,
-        "name": "ماسك ايكل اصفر",
-        "price": 25,
-        "image": "assets/uploads/p-535-mwt5ymfb.jpg"
-      },
-      {
-        "code": 536,
-        "name": "ماسك ايكل روز",
-        "price": 25,
-        "image": "assets/uploads/p-536-mwt5zeuk.jpg"
-      },
-      {
-        "code": 537,
-        "name": "ماسك ايكل بلاك",
-        "price": 25,
-        "image": "assets/uploads/p-537-mwt5zt0b.jpg"
-      },
-      {
-        "code": 538,
-        "name": "ماسك ايكل بلو بلاك",
-        "price": 25,
-        "image": "assets/uploads/p-538-mwt643qj.jpg"
-      },
-      {
-        "code": 539,
-        "name": "ماسك بوبانا بلاك",
-        "price": 30,
-        "image": "assets/uploads/p-539-mwt64l6u.jpg"
-      },
-      {
-        "code": 540,
-        "name": "ماسك بوبانا اصفر",
-        "price": 30,
-        "image": "assets/uploads/p-540-mwt64yx1.jpg"
-      },
-      {
-        "code": 541,
-        "name": "ماسك يارا",
-        "price": 35,
-        "image": "assets/uploads/p-541-mwt65dq9.jpg"
-      },
-      {
         "code": 543,
         "name": "اليفيف هيالورون مرطب 200 مل",
         "price": 120,
@@ -2786,12 +2738,6 @@
         "name": "اليفيف ارجنين 400 مل",
         "price": 155,
         "image": "assets/uploads/p-553-mwt69wj1.jpg"
-      },
-      {
-        "code": 581,
-        "name": "ماسك ايكل بيرل",
-        "price": 25,
-        "image": "assets/uploads/p-581-mwt6aees.jpg"
       },
       {
         "code": 705,
@@ -2930,12 +2876,6 @@
         "name": "زيت فاتيكا 90 مل بالزيت الزتون",
         "price": 25,
         "image": "assets/uploads/p-99-mwt6n5if.jpg"
-      },
-      {
-        "code": 100,
-        "name": "نيفيا كريم 60 مل",
-        "price": 60,
-        "image": "assets/uploads/p-100-mwt6o0a2.jpg"
       },
       {
         "code": 185,
