@@ -34,6 +34,13 @@
       "price": 90,
       "oldPrice": 120,
       "img": "assets/uploads/offer-4-mxa7ac72.jpg"
+    },
+    {
+      "title": "مسك امارتى 3 ق",
+      "desc": "",
+      "price": 950,
+      "oldPrice": 1050,
+      "img": "assets/uploads/offer-5-mxq28cs2.jpg"
     }
   ],
   "categories": {
