@@ -1,5 +1,5 @@
 (()=>{
-const KEY='gidawy_cart',WA='201001860754';
+const KEY='gidawy_cart',WA='201217796079';
 let cart=[];try{cart=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){}
 const $=s=>document.querySelector(s);
 const tot=()=>cart.reduce((s,i)=>s+i.price*i.qty,0),cnt=()=>cart.reduce((s,i)=>s+i.qty,0);
