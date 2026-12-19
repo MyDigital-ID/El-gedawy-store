@@ -1790,7 +1790,8 @@
       {
         "code": 995,
         "name": "مفرش ميجا 110*110 22ق",
-        "price": 45
+        "price": 45,
+        "image": "assets/uploads/p-995-mxu3ue6l.jpg"
       },
       {
         "code": 994,
@@ -2101,29 +2102,6 @@
         "name": "طبق فويل مدور",
         "price": 4,
         "image": "assets/uploads/p-774-mwne439y.jpg"
-      }
-    ]
-  },
-  "tablecloths": {
-    "title": "مفارش سفرة",
-    "products": [
-      {
-        "code": 9,
-        "name": "مفرش سفرة 90*110 18ق",
-        "price": 35,
-        "image": "assets/uploads/p-9-mwooafen.jpg"
-      },
-      {
-        "code": 11,
-        "name": "مفرش ميجا 90*110 30ق",
-        "price": 55,
-        "image": "assets/uploads/p-11-mwooao3u.jpg"
-      },
-      {
-        "code": 12,
-        "name": "مفرش ميجا 110*110 22ق",
-        "price": 45,
-        "image": "assets/uploads/p-12-mwooay0j.jpg"
       }
     ]
   },
