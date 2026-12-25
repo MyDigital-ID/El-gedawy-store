@@ -1605,6 +1605,16 @@
     "title": "حفاضات ومعجون أسنان",
     "products": [
       {
+        "code": 1010,
+        "name": "كلوس اب احمر  50مل",
+        "price": 33
+      },
+      {
+        "code": 1009,
+        "name": "سيجنال مكافح التسوس 50مل",
+        "price": 28
+      },
+      {
         "code": 1008,
         "name": "كلوس اب اخضر 25مل",
         "price": 18
@@ -1681,18 +1691,6 @@
         "name": "بامبرز بانتس 5",
         "price": 440,
         "image": "assets/uploads/p-250-my2sfwj7.jpg"
-      },
-      {
-        "code": 271,
-        "name": "سيجنال مكافح التسوس 50مل",
-        "price": 28,
-        "image": "assets/uploads/p-271-mwn9ukp3.jpg"
-      },
-      {
-        "code": 272,
-        "name": "كلوس اب احمر  50مل",
-        "price": 33,
-        "image": "assets/uploads/p-272-mwn9uw28.jpg"
       },
       {
         "code": 273,
