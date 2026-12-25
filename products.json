@@ -1605,6 +1605,16 @@
     "title": "حفاضات ومعجون أسنان",
     "products": [
       {
+        "code": 1004,
+        "name": "خلة اسنان",
+        "price": 15
+      },
+      {
+        "code": 1002,
+        "name": "خلة اسنان بلاستيك",
+        "price": 15
+      },
+      {
         "code": 1001,
         "name": "فاين كبار سن",
         "price": 500,
@@ -1621,12 +1631,6 @@
         "name": "XL فاين كبار السن28ق",
         "price": 475,
         "image": "assets/uploads/p-839-mx62tywv.jpg"
-      },
-      {
-        "code": 391,
-        "name": "خلة اسنان بلاستيك",
-        "price": 15,
-        "image": "assets/uploads/p-391-mwn9pwib.jpg"
       },
       {
         "code": 208,
@@ -1743,12 +1747,6 @@
         "image": "assets/uploads/p-291-mwn9xtsj.jpg"
       },
       {
-        "code": 377,
-        "name": "خلة اسنان",
-        "price": 15,
-        "image": "assets/uploads/p-377-mwn9y50h.jpg"
-      },
-      {
         "code": 395,
         "name": "سجنال 25 جم",
         "price": 15,
@@ -1759,12 +1757,6 @@
         "name": "سجنال 120 جم +كومبليت 20 مل",
         "price": 65,
         "image": "assets/uploads/p-396-mx4h1sah.jpg"
-      },
-      {
-        "code": 470,
-        "name": "فاين كبار سن",
-        "price": 500,
-        "image": "assets/uploads/p-470-mwn9z11x.jpg"
       },
       {
         "code": 640,
