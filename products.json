@@ -1605,6 +1605,26 @@
     "title": "حفاضات ومعجون أسنان",
     "products": [
       {
+        "code": 1008,
+        "name": "كلوس اب اخضر 25مل",
+        "price": 18
+      },
+      {
+        "code": 1007,
+        "name": "كلوس اب اخضر 100مل",
+        "price": 53
+      },
+      {
+        "code": 1006,
+        "name": "كلوس اب احمر  100مل",
+        "price": 53
+      },
+      {
+        "code": 1005,
+        "name": "كلوس اب احمر 25مل",
+        "price": 18
+      },
+      {
         "code": 1004,
         "name": "خلة اسنان",
         "price": 15
@@ -1652,50 +1672,26 @@
       },
       {
         "code": 249,
-        "name": "سيجنال مكافح التسوس 50مل",
-        "price": 28,
+        "name": "بامبرز بانتس 4",
+        "price": 395,
         "image": "assets/uploads/p-249-mwn9saqk.jpg"
       },
       {
         "code": 250,
-        "name": "كلوس اب احمر  50مل",
-        "price": 33,
+        "name": "بامبرز بانتس 5",
+        "price": 440,
         "image": "assets/uploads/p-250-mwn9svw4.jpg"
       },
       {
-        "code": 251,
-        "name": "كلوس اب احمر 25مل",
-        "price": 18,
-        "image": "assets/uploads/p-251-mwn9t6nr.jpg"
-      },
-      {
-        "code": 252,
-        "name": "كلوس اب احمر  100مل",
-        "price": 53,
-        "image": "assets/uploads/p-252-mwn9tjlq.jpg"
-      },
-      {
-        "code": 253,
-        "name": "كلوس اب اخضر 100مل",
-        "price": 53,
-        "image": "assets/uploads/p-253-mwn9tv22.jpg"
-      },
-      {
-        "code": 254,
-        "name": "كلوس اب اخضر 25مل",
-        "price": 18,
-        "image": "assets/uploads/p-254-mwn9u9ru.jpg"
-      },
-      {
         "code": 271,
-        "name": "بامبرز بانتس مقاس 4",
-        "price": 395,
+        "name": "سيجنال مكافح التسوس 50مل",
+        "price": 28,
         "image": "assets/uploads/p-271-mwn9ukp3.jpg"
       },
       {
         "code": 272,
-        "name": "بامبرز بانتس مقاس 5",
-        "price": 440,
+        "name": "كلوس اب احمر  50مل",
+        "price": 33,
         "image": "assets/uploads/p-272-mwn9uw28.jpg"
       },
       {
