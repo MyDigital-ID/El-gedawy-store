@@ -1605,6 +1605,12 @@
     "title": "حفاضات ومعجون أسنان",
     "products": [
       {
+        "code": 1001,
+        "name": "فاين كبار سن",
+        "price": 500,
+        "image": "assets/uploads/p-1001-my2s53ky.jpg"
+      },
+      {
         "code": 840,
         "name": "XL فاين كبار السن18ق",
         "price": 200,
