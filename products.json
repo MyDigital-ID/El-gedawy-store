@@ -1605,6 +1605,36 @@
     "title": "حفاضات ومعجون أسنان",
     "products": [
       {
+        "code": 1016,
+        "name": "معجون مسواك 140مل",
+        "price": 40
+      },
+      {
+        "code": 1015,
+        "name": "سجنال 100مل اعشاب",
+        "price": 65
+      },
+      {
+        "code": 1014,
+        "name": "سجنال 100مل قرنفل",
+        "price": 65
+      },
+      {
+        "code": 1013,
+        "name": "سيجنال فحم 100مل",
+        "price": 55
+      },
+      {
+        "code": 1012,
+        "name": "سجنال 120 جم +كومبليت 20 مل",
+        "price": 65
+      },
+      {
+        "code": 1011,
+        "name": "سجنال 25 جم",
+        "price": 15
+      },
+      {
         "code": 1010,
         "name": "كلوس اب احمر  50مل",
         "price": 33,
@@ -1747,42 +1777,6 @@
         "name": "بيبى جوى مقاس 5",
         "price": 410,
         "image": "assets/uploads/p-291-mwn9xtsj.jpg"
-      },
-      {
-        "code": 395,
-        "name": "سجنال 25 جم",
-        "price": 15,
-        "image": "assets/uploads/p-395-mwn9ylkr.jpg"
-      },
-      {
-        "code": 396,
-        "name": "سجنال 120 جم +كومبليت 20 مل",
-        "price": 65,
-        "image": "assets/uploads/p-396-mx4h1sah.jpg"
-      },
-      {
-        "code": 640,
-        "name": "سيجنال فحم 100مل",
-        "price": 55,
-        "image": "assets/uploads/p-640-mwn9zcmi.jpg"
-      },
-      {
-        "code": 644,
-        "name": "معجون مسواك 140مل",
-        "price": 40,
-        "image": "assets/uploads/p-644-mwn9zo61.jpg"
-      },
-      {
-        "code": 666,
-        "name": "سجنال 100مل قرنفل",
-        "price": 65,
-        "image": "assets/uploads/p-666-mwn9zz8t.jpg"
-      },
-      {
-        "code": 667,
-        "name": "سجنال 100مل اعشاب",
-        "price": 65,
-        "image": "assets/uploads/p-667-mwna0bzw.jpg"
       },
       {
         "code": 370,
