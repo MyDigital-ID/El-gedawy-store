@@ -1631,11 +1631,12 @@
       {
         "code": 1012,
         "name": "سجنال 120 جم +كومبليت 20 مل",
-        "price": 65
+        "price": 65,
+        "image": "assets/uploads/p-1012-my4a0op8.jpg"
       },
       {
         "code": 1011,
-        "name": "سجنال 25 جم",
+        "name": "سجنال  25 مل",
         "price": 15
       },
       {
