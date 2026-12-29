@@ -2644,6 +2644,12 @@
     "title": "عناية بالشعر",
     "products": [
       {
+        "code": 1023,
+        "name": "فاتيكا كريم 190مل",
+        "price": 85,
+        "image": "assets/uploads/p-1023-my8hs9eh.jpg"
+      },
+      {
         "code": 1021,
         "name": "دابر فاتيكا حمام كريم 450مل",
         "price": 90,
