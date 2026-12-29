@@ -3537,6 +3537,12 @@
     "title": "شاور جل وعناية بالجسم",
     "products": [
       {
+        "code": 1029,
+        "name": "مواس نص",
+        "price": 1,
+        "image": "assets/uploads/p-1029-my8hyhqh.jpg"
+      },
+      {
         "code": 1028,
         "name": "اكتف مان فوم حلاقه 200مل",
         "price": 75,
