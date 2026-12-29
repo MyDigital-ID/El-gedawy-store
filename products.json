@@ -2644,6 +2644,12 @@
     "title": "عناية بالشعر",
     "products": [
       {
+        "code": 1021,
+        "name": "دابر فاتيكا حمام كريم 450مل",
+        "price": 90,
+        "image": "assets/uploads/p-1021-my8hpqi1.jpg"
+      },
+      {
         "code": 985,
         "name": "فرشه ايمانت",
         "price": 55,
