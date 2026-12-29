@@ -3537,6 +3537,12 @@
     "title": "شاور جل وعناية بالجسم",
     "products": [
       {
+        "code": 1027,
+        "name": "دوف شاور 500مل",
+        "price": 140,
+        "image": "assets/uploads/p-1027-my8hwf7m.jpg"
+      },
+      {
         "code": 1026,
         "name": "انجرام كريم حلاقه 60جرام",
         "price": 60,
