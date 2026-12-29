@@ -4498,6 +4498,12 @@
     "title": "عناية المرأة",
     "products": [
       {
+        "code": 1030,
+        "name": "ريكسونا رول 50مل",
+        "price": 80,
+        "image": "assets/uploads/p-1030-my8hzxnm.jpg"
+      },
+      {
         "code": 1025,
         "name": "أليس ليفة مغربي",
         "price": 55,
