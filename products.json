@@ -3,6 +3,12 @@
     "title": "مناديل ورقية وورق تواليت",
     "products": [
       {
+        "code": 1020,
+        "name": "فاين سحب 4 ط",
+        "price": 32,
+        "image": "assets/uploads/p-1020-my8homck.jpg"
+      },
+      {
         "code": 1000,
         "name": "وايت وايبس بيبي 72ق",
         "price": 40,
