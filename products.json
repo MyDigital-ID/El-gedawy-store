@@ -2644,6 +2644,12 @@
     "title": "عناية بالشعر",
     "products": [
       {
+        "code": 1024,
+        "name": "فاتيكا كريم 125مل",
+        "price": 65,
+        "image": "assets/uploads/p-1024-my8ht52m.jpg"
+      },
+      {
         "code": 1023,
         "name": "فاتيكا كريم 190مل",
         "price": 85,
