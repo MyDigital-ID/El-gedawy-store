@@ -3537,6 +3537,12 @@
     "title": "شاور جل وعناية بالجسم",
     "products": [
       {
+        "code": 1028,
+        "name": "اكتف مان فوم حلاقه 200مل",
+        "price": 75,
+        "image": "assets/uploads/p-1028-my8hx544.jpg"
+      },
+      {
         "code": 1027,
         "name": "دوف شاور 500مل",
         "price": 140,
