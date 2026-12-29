@@ -4462,6 +4462,12 @@
     "title": "عناية المرأة",
     "products": [
       {
+        "code": 1022,
+        "name": "دوف كريم ترطيب 150مل",
+        "price": 135,
+        "image": "assets/uploads/p-1022-my8hrepb.jpg"
+      },
+      {
         "code": 972,
         "name": "كير&مور ٧٥ ملل",
         "price": 50,
