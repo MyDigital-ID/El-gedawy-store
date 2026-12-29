@@ -3537,6 +3537,12 @@
     "title": "شاور جل وعناية بالجسم",
     "products": [
       {
+        "code": 1026,
+        "name": "انجرام كريم حلاقه 60جرام",
+        "price": 60,
+        "image": "assets/uploads/p-1026-my8hvueg.jpg"
+      },
+      {
         "code": 990,
         "name": "ريفولى شاور 2 لتر",
         "price": 190,
